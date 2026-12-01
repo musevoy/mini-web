@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"Minimal web service","engines":{"node":">=18"},"main":"index.js","name":"mini-web","scripts":{"start":"node index.js"},"version":"1.0.0"}
